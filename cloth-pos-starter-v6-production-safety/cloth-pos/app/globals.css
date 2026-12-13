@@ -295,3 +295,39 @@ footer{font-size:13px;color:#71809b}
     margin-right: 0 !important;
   }
 }
+
+/* V7.10.3 — saved-record tables become readable stacked cards on phones. */
+@media screen and (max-width: 700px) {
+  .table-wrap { overflow: visible !important; }
+  .table-wrap > table { display:block; width:100%; min-width:0 !important; border-collapse:separate; border-spacing:0; }
+  .table-wrap > table > thead { display:none; }
+  .table-wrap > table > tbody { display:grid; grid-template-columns:minmax(0,1fr); gap:12px; width:100%; }
+  .table-wrap > table > tbody > tr {
+    display:flex; flex-direction:column; width:100%; min-width:0;
+    padding:10px 13px; border:1px solid #dce8e1; border-left:4px solid #167a55;
+    border-radius:13px; background:linear-gradient(145deg,#fff 0%,#f6fbf8 100%);
+    box-shadow:0 3px 12px rgba(22,54,39,.07); overflow:hidden;
+  }
+  .table-wrap > table > tbody > tr > td {
+    display:flex; align-items:flex-start; justify-content:space-between; gap:12px;
+    width:100%; min-width:0; padding:9px 2px; border-bottom:1px solid #edf2ee;
+    white-space:normal; text-align:right; font-size:14px; line-height:1.4;
+    overflow-wrap:anywhere;
+  }
+  .table-wrap > table > tbody > tr > td:last-child { border-bottom:0; }
+  .table-wrap > table > tbody > tr > td::before {
+    content:attr(data-label); flex:0 0 39%; max-width:44%; text-align:left;
+    color:#607269; font-size:12px; font-weight:800; text-transform:capitalize;
+  }
+  .table-wrap > table > tbody > tr > td:not([data-label])::before { content:"Details"; }
+  .table-wrap > table > tbody > tr > td:only-child { justify-content:flex-start; text-align:left; }
+  .table-wrap .row-actions { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:8px; }
+  .table-wrap .print-action, .table-wrap .delete-action { min-height:38px; padding:8px 12px; border-radius:9px; }
+  .table-wrap > table > tfoot { display:block; margin-top:12px; padding:10px 13px; border:1px solid #b9d7c6; border-radius:12px; background:#eaf6ef; }
+  .table-wrap > table > tfoot > tr { display:flex; flex-wrap:wrap; gap:8px; }
+  .table-wrap > table > tfoot th, .table-wrap > table > tfoot td {
+    display:inline-flex; padding:5px 7px; border:0; white-space:normal;
+    color:#145b3e; font-size:13px; font-weight:800; background:transparent;
+  }
+  .table-wrap .empty { background:#fff; border:1px dashed #cbdcd1; border-radius:13px; }
+}
