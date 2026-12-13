@@ -331,3 +331,14 @@ footer{font-size:13px;color:#71809b}
   }
   .table-wrap .empty { background:#fff; border:1px dashed #cbdcd1; border-radius:13px; }
 }
+
+
+/* V7.10.4 — larger saved-record card typography on mobile. */
+@media screen and (max-width: 700px) {
+  .table-wrap > table > tbody > tr { padding: 13px 15px; }
+  .table-wrap > table > tbody > tr > td { font-size: 16px !important; line-height: 1.5; padding: 11px 2px; font-weight: 600; }
+  .table-wrap > table > tbody > tr > td::before { font-size: 15px !important; line-height: 1.45; font-weight: 800; color: #334f42; }
+  .table-wrap .row-actions button,
+  .table-wrap .print-action,
+  .table-wrap .delete-action { font-size: 15px; font-weight: 700; min-height: 42px; }
+}
