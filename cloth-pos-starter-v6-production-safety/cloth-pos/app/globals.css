@@ -106,3 +106,44 @@ footer{font-size:13px;color:#71809b}
 
 /* V7.6 helper copy shown under the tailor stitching-rate field. */
 .field-hint{display:block;margin:6px 0 0;color:#64748b;font-size:12px;line-height:1.45;font-weight:500}
+
+/* Report table totals */
+.reports-view table tfoot th,
+.reports-view table tfoot td {
+  background: #eaf1fb;
+  color: #102b50;
+  font-weight: 800;
+  border-top: 2px solid #9bb5d5;
+  padding: 13px 12px;
+  white-space: nowrap;
+}
+.reports-view table tfoot th:first-child { text-align: left; }
+@media print {
+  .reports-view table tfoot th,
+  .reports-view table tfoot td { background: #eef2f7 !important; color: #111 !important; }
+}
+
+/* Report table totals */
+.reports-view table tfoot th,
+.reports-view table tfoot td {
+  background: #eaf1fb;
+  color: #102b50;
+  font-weight: 800;
+  border-top: 2px solid #9bb5d5;
+  padding: 13px 12px;
+  white-space: nowrap;
+}
+.reports-view table tfoot th:first-child { text-align: left; }
+@media print {
+  .reports-view table tfoot th,
+  .reports-view table tfoot td { background: #eef2f7 !important; color: #111 !important; }
+}
+.panel table tfoot th,
+.panel table tfoot td {
+  background: #eaf1fb;
+  color: #102b50;
+  font-weight: 800;
+  border-top: 2px solid #9bb5d5;
+  padding: 13px 12px;
+  white-space: nowrap;
+}
