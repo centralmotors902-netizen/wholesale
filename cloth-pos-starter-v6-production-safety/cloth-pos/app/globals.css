@@ -394,3 +394,7 @@ footer{font-size:13px;color:#71809b}
  .dashboard-balances .report-card b { font-size:22px; }
  .dashboard-balances .report-card span { font-size:12px; }
 }
+
+/* V7.10.11: make the tailor the clear focal point in the Stitched Pieces widget. */
+.stats .tailor-widget-image { width: 86px; height: 68px; flex-basis: 86px; object-position: center 38%; border-radius: 11px; }
+@media (max-width:700px) { .stats .tailor-widget-image { width: 72px; height: 62px; flex-basis: 72px; object-position: center 38%; } }
