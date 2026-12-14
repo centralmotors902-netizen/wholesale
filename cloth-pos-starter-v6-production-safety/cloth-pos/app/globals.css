@@ -344,3 +344,20 @@ footer{font-size:13px;color:#71809b}
 }
 /* Read-only calculated amount fields */
 .form-grid input.readonly-field{background:#edf6f1;border-color:#b9d9c8;color:#116344;font-weight:800;cursor:not-allowed;}
+
+/* Dashboard KPI widgets: clearer descriptions and larger illustrations */
+.stats .stat { min-height: 164px; padding: 20px 21px; }
+.stats .stat-top { font-size: 16px; line-height: 1.35; color: #263b32; }
+.stats .stat-content { min-height: 92px; align-items: center; gap: 12px; margin-top: 10px; }
+.stats .stat-content > div { flex: 1 1 auto; min-width: 0; }
+.stats .stat-content strong { font-size: 26px; line-height: 1.25; margin: 0 0 7px; }
+.stats .stat-content small { display: block; max-width: 230px; color: #53665c; font-size: 14px; font-weight: 600; line-height: 1.45; }
+.stats .stat-content img { width: 104px; height: 92px; flex: 0 0 104px; object-fit: contain; opacity: 1; }
+@media (max-width: 700px) {
+  .stats .stat { min-height: 142px; padding: 17px; }
+  .stats .stat-top { font-size: 16px; }
+  .stats .stat-content { min-height: 82px; }
+  .stats .stat-content strong { font-size: 23px; }
+  .stats .stat-content small { font-size: 14px; line-height: 1.45; }
+  .stats .stat-content img { width: 88px; height: 80px; flex-basis: 88px; }
+}
