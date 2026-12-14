@@ -361,3 +361,36 @@ footer{font-size:13px;color:#71809b}
   .stats .stat-content small { font-size: 14px; line-height: 1.45; }
   .stats .stat-content img { width: 88px; height: 80px; flex-basis: 88px; }
 }
+
+
+/* V7.10.9 — use the real dashboard photos in place of decorative icons. */
+.stats .stat-top { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.stats .stat-widget-image { display:block; width:64px; height:58px; flex:0 0 64px; object-fit:cover; object-position:center; border-radius:11px; }
+.stats .stat-content { margin-top:12px; min-height:0; }
+.stats .stat-content strong { font-size:27px; font-weight:900; }
+@media (max-width:700px) { .stats .stat-widget-image { width:56px; height:52px; flex-basis:56px; } }
+
+/* Dashboard summary cards: stronger labels and six distinct, readable colors. */
+.dashboard-balances .report-card { border:1px solid transparent; border-left-width:5px; padding:19px; gap:9px; }
+.dashboard-balances .report-card small { font-size:15px; line-height:1.4; font-weight:900; letter-spacing:.1px; }
+.dashboard-balances .report-card b { font-size:25px; line-height:1.3; font-weight:900; overflow-wrap:anywhere; }
+.dashboard-balances .report-card span { font-size:13px; line-height:1.45; font-weight:650; }
+.dashboard-balances .report-card:nth-child(1) { background:#eef4ff; border-color:#c9d9ff; border-left-color:#315efb; }
+.dashboard-balances .report-card:nth-child(1) small,.dashboard-balances .report-card:nth-child(1) b { color:#2349b8; }
+.dashboard-balances .report-card:nth-child(2) { background:#eaf8f2; border-color:#bfe8d5; border-left-color:#0f9d78; }
+.dashboard-balances .report-card:nth-child(2) small,.dashboard-balances .report-card:nth-child(2) b { color:#087653; }
+.dashboard-balances .report-card:nth-child(3) { background:#fff5e5; border-color:#f4ddb1; border-left-color:#d88912; }
+.dashboard-balances .report-card:nth-child(3) small,.dashboard-balances .report-card:nth-child(3) b { color:#9a5a00; }
+.dashboard-balances .report-card:nth-child(4) { background:#f3edff; border-color:#d9c9ff; border-left-color:#8051d6; }
+.dashboard-balances .report-card:nth-child(4) small,.dashboard-balances .report-card:nth-child(4) b { color:#6335b4; }
+.dashboard-balances .report-card:nth-child(5) { background:#fff0f1; border-color:#f6cbd0; border-left-color:#d64b61; }
+.dashboard-balances .report-card:nth-child(5) small,.dashboard-balances .report-card:nth-child(5) b { color:#ad2e45; }
+.dashboard-balances .report-card:nth-child(6) { background:#eaf6fb; border-color:#c3e4f1; border-left-color:#1685ad; }
+.dashboard-balances .report-card:nth-child(6) small,.dashboard-balances .report-card:nth-child(6) b { color:#126889; }
+.dashboard-balances .report-card .text-button { font-weight:900; }
+@media (max-width:700px) {
+ .dashboard-balances .report-card { padding:14px; gap:8px; }
+ .dashboard-balances .report-card small { font-size:14px; }
+ .dashboard-balances .report-card b { font-size:22px; }
+ .dashboard-balances .report-card span { font-size:12px; }
+}
