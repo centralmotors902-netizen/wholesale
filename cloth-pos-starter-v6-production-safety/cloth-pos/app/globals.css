@@ -37,7 +37,7 @@
 .stat-content>div{min-width:0}
 .stat-content strong{margin:0 0 4px;overflow-wrap:anywhere}
 .stat-content small{display:block;line-height:1.35}
-.stat-content img{width:76px;height:68px;object-fit:contain;flex:0 0 76px;opacity:.95}
+.stat-content img{width:76px;height:68px;object-fit:cover;object-position:center;border-radius:10px;flex:0 0 76px;opacity:1}
 .quick{position:relative;overflow:hidden;min-height:132px;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr;align-items:start}
 .quick-image{position:absolute;width:100px;height:88px;object-fit:contain;right:5px;top:10px;opacity:.22;pointer-events:none}
 .quick-icon{position:relative;z-index:1;grid-column:1;grid-row:1}
@@ -352,7 +352,7 @@ footer{font-size:13px;color:#71809b}
 .stats .stat-content > div { flex: 1 1 auto; min-width: 0; }
 .stats .stat-content strong { font-size: 26px; line-height: 1.25; margin: 0 0 7px; }
 .stats .stat-content small { display: block; max-width: 230px; color: #53665c; font-size: 14px; font-weight: 600; line-height: 1.45; }
-.stats .stat-content img { width: 104px; height: 92px; flex: 0 0 104px; object-fit: contain; opacity: 1; }
+.stats .stat-content img { width: 104px; height: 92px; flex: 0 0 104px; object-fit: cover; object-position: center; border-radius: 12px; opacity: 1; }
 @media (max-width: 700px) {
   .stats .stat { min-height: 142px; padding: 17px; }
   .stats .stat-top { font-size: 16px; }
