@@ -342,3 +342,5 @@ footer{font-size:13px;color:#71809b}
   .table-wrap .print-action,
   .table-wrap .delete-action { font-size: 15px; font-weight: 700; min-height: 42px; }
 }
+/* Read-only calculated amount fields */
+.form-grid input.readonly-field{background:#edf6f1;border-color:#b9d9c8;color:#116344;font-weight:800;cursor:not-allowed;}
